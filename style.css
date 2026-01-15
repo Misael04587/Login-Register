@@ -1,0 +1,116 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #1d2671, #c33764);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+/* ---------- CARD ---------- */
+
+.auth-container {
+  width: 100%;
+  max-width: 420px;
+  padding: 20px;
+}
+
+.auth-card {
+  background: rgba(255, 255, 255, 0.12);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 59px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+  position: relative;
+  overflow: hidden;
+}
+
+/* ---------- FORMS ---------- */
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  transition: 0.4s ease;
+}
+
+.form h1 {
+  font-size: 1.9rem;
+}
+
+.form p {
+  opacity: 0.85;
+  margin-bottom: 10px;
+}
+
+.form input {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  outline: none;
+}
+
+.form button {
+  padding: 12px;
+  border-radius: 10px;
+  border: none;
+  background: #c33764;
+  color: #fff;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.form button.secondary {
+  background: transparent;
+  border: 2px solid #fff;
+}
+
+.switch {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  opacity: 0.85;
+}
+
+.switch span {
+  color: #ffd6e6;
+  font-weight: bold;
+}
+
+/* ---------- TOGGLE LOGIC ---------- */
+
+.register {
+  position: absolute;
+  top: 35px;
+  left: 35px;
+  right: 35px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px);
+}
+
+#toggleForm:checked ~ .login {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-20px);
+}
+
+#toggleForm:checked ~ .register {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.login {
+  opacity: 1;
+  pointer-events: auto;
+}

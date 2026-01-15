@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login PRO</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="auth-container">
+    <div class="auth-card">
+
+      <!-- TOGGLE -->
+      <input type="checkbox" id="toggleForm" hidden>
+
+      <!-- LOGIN -->
+      <form class="form login">
+        <h1>Bienvenido 👋</h1>
+        <p>Inicia sesión para continuar</p>
+
+        <input type="email" id="email-login" placeholder="Correo electrónico">
+        <input type="password" id="password-login" placeholder="Contraseña">
+
+        <button id="btn-login">Entrar</button>
+
+        <label for="toggleForm" class="switch">
+          ¿No tienes cuenta? <span>Regístrate</span>
+        </label>
+      </form>
+
+      <!-- REGISTER -->
+      <form class="form register">
+        <h1>Crear cuenta ✨</h1>
+        <p>Regístrate para comenzar</p>
+
+        <input type="text" id="nombre-register" placeholder="Nombre completo" required>
+        <input type="email" id="email-register" placeholder="Correo electrónico" required>
+        <input type="password" id="password-register" placeholder="Contraseña" required>
+
+        <button class="secondary" id="btn">Registrarse</button>
+
+        <label for="toggleForm" class="switch">
+          ¿Ya tienes cuenta? <span>Inicia sesión</span>
+        </label>
+      </form>
+
+    </div>
+  </div>
+
+</body>
+<script src="main.js"></script>
+</html>
